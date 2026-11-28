@@ -1,0 +1,16 @@
+{
+  "name": "明細カテゴリー集計",
+  "short_name": "明細集計",
+  "description": "明細書PDFを端末内だけで読み取り、カテゴリー別に合計するツール",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1433",
+  "theme_color": "#0b1433",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
