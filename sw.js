@@ -1,6 +1,6 @@
 // オフライン用：アプリ本体だけを端末にキャッシュする。明細データは一切扱わない。
 // index.html を更新したら VERSION の数字を上げると、次回起動時に新しい版へ入れ替わる。
-const VERSION = 'v6';
+const VERSION = 'v7';
 const CACHE = 'meisai-' + VERSION;
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
